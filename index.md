@@ -8,6 +8,7 @@ A new deep-dive into NXP wireless chips every day — Wi-Fi/Bluetooth, Thread/Zi
 
 #### December
 
+- [2026-12-25](posts/2026/12/25.html)
 - [2026-12-24](posts/2026/12/24.html)
 - [2026-12-23](posts/2026/12/23.html)
 - [2026-12-22](posts/2026/12/22.html)
